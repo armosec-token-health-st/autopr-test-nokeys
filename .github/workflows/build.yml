@@ -11,7 +11,7 @@ jobs:
         continue-on-error: true
         timeout-minutes: 2
         with:
-          account-id: ${{ vars.ARMO_ACCOUNT_ID }}
+          account-id: ${{ secrets.ARMO_ACCOUNT_ID }}
           access-key: ${{ secrets.ARMO_ACCESS_KEY }}
       - uses: actions/checkout@v4
       - run: echo build
